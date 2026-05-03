@@ -1,0 +1,129 @@
+/* 
+Font: Arial, sans-serif
+Colors: 
+Background color - #f3f3f3
+Contrasting background - #e0e0e0
+Main elements - #000000
+White elements - #FFFFFF
+Borders: Must be 5px round on all form elements
+Font-size: 
+Body font size - 16px 
+Error messages font size - 12px 
+*/
+
+/* * {
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+} */
+
+body {
+  background-color: #f3f3f3;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  height: 102px;
+  background-color: #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 6px;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: start;
+  padding: 32px 0px 0px 32px;
+  gap: 20px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+input,
+select {
+  height: 49.6px;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  padding: 0px 12px 0px 12px;
+  font-size: 16px;
+  background-color: #ffffff;
+}
+
+small {
+  font-size: 12px;
+}
+
+#country-card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 32px;
+}
+
+.countries-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+.country-card {
+  background-color: #e0e0e0;
+  border: 2px solid #e0e0e0;
+  padding: 20px;
+}
+
+.country-card img {
+  width: 200px;
+  height: 105px;
+  object-fit: cover;
+  display: block;
+}
+
+.country-card h2 {
+  margin: 10px 0;
+}
+
+.country-card p {
+  margin: 4.32px;
+}
+
+#show-more,
+#back-btn {
+  margin: 10px 0 32px 32px;
+  height: 38.4px;
+  background-color: #333333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+.details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+}
+
+#country-flag {
+  max-width: 500px;
+}
+
+.info-container {
+  text-align: left;
+  font-size: 16px;
+  max-width: 500px;
+  width: 100%;
+}
